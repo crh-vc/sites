@@ -1,2 +1,3 @@
+bayesbrowser.com
 lesswrong.app
 metaculus.app
