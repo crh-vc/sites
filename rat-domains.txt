@@ -1,3 +1,7 @@
 bayesbrowser.com
 lesswrong.app
 metaculus.app
+pdoompop.com
+qualiaml.com
+qualiaml.org
+zwasai.com
