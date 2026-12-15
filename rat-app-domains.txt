@@ -1,0 +1,2 @@
+lesswrong.app
+metaculus.app
