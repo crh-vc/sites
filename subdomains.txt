@@ -18,11 +18,13 @@ chat
 church
 clips
 cloud
+cm,CM,Construction Management
 csv
 ctag
 cv
 dating
-db
+db,Db,database
+dba,DBA,doing business as
 dev
 docs
 domains
@@ -30,6 +32,7 @@ doom
 email
 evals
 flea
+fm,FM,Facility Management,
 forum
 foundation
 git
@@ -37,6 +40,7 @@ gov
 gtag
 happy
 help
+hoa,HOA,Homeowners Association 
 home
 hub
 id
@@ -54,14 +58,14 @@ maps
 markets
 mcp
 me
-ml
+ml,ML,Machine Learning
 music
 network
-nr8
+nr8,narrate
 org
 oss
 people
-pod
+pod,Podcast
 pop
 principal
 pro
@@ -69,15 +73,15 @@ provider
 provo
 qualia
 readme
-realestate
+re,RE,real-estate
 report
 router
 rust
-sbla
-sbtx
+sbla,Starbase Louisiana
+sbtx,Starbase Texas
 secular
 security
-sfba
+sfba,San Francisco Bay Area
 sheets
 shop
 site
