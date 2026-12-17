@@ -1,0 +1,2 @@
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/alias_subdomain_mappings/table.txt
+alias_subdomain_mappings, 120
