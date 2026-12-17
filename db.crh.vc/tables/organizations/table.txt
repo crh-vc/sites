@@ -1,2 +1,2 @@
-Table=organizations
-Expected_records=3
+https://github.com/crh-vc/websites/edit/main/db.crh.vc/tables/organizations/table.txt
+organizations, 3
