@@ -1,0 +1,2 @@
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/chatgpt_accounts/table.txt
+chatgpt_accounts, Expandable
