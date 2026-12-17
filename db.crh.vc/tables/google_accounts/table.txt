@@ -1,2 +1,2 @@
-Table=google_accounts
-Expected_records=6
+https://github.com/crh-vc/websites/edit/main/db.crh.vc/tables/google_accounts/table.txt
+google_accounts, 6
