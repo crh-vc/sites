@@ -1,0 +1,3 @@
+chatgpt_chats
+chatgpt_chatmaps
+chatgpt_user_actions
