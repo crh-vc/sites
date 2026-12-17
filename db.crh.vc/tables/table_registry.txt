@@ -1,0 +1,10 @@
+Table, Expected_records, Note
+organizations, 3
+google_accounts, 6
+workspace_accounts, 4
+email_aliases, 120
+subdomains, 120, proposed
+alias_subdomain_mappings, 120
+providers, Expandable
+chatgpt_accounts, Expandable
+architecture_decisions, Expandable
