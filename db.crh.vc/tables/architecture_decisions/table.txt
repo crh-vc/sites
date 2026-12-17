@@ -1,0 +1,2 @@
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/architecture_decisions/table.txt
+architecture_decisions, Expandable
