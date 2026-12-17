@@ -1,10 +1,20 @@
-Table, Expected_records, Note
+Table, Expected_records
 organizations, 3
 google_accounts, 6
 workspace_accounts, 4
 email_aliases, 120
-subdomains, 120, proposed
+subdomains, 120 proposed
 alias_subdomain_mappings, 120
 providers, Expandable
 chatgpt_accounts, Expandable
 architecture_decisions, Expandable
+
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/organizations/table.txt
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/google_accounts/table.txt
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/workspace_accounts/table.txt
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/email_aliases/table.txt
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/subdomains/table.txt
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/alias_subdomain_mappings/table.txt
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/providers/table.txt
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/chatgpt_accounts/table.txt
+https://github.com/crh-vc/websites/blob/main/db.crh.vc/tables/architecture_decisions/table.txt
