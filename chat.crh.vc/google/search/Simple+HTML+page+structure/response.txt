@@ -1,0 +1,29 @@
+A basic HTML document consists of a <!DOCTYPE html> declaration followed by the <html>, <head>, and <body> elements.
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+    <p>This is a paragraph.</p>
+</body>
+</html>
+Use code with caution.
+
+Key Components
+
+• <!DOCTYPE html>: Tells the web browser that this document is written in HTML5.
+• <html>: The root element that wraps all the content on the entire page. The lang="en" attribute specifies the language for search engines and screen readers.
+• <head>: Contains metadata (information about the page) that isn't displayed directly on the webpage.
+	• <meta charset="UTF-8">: Ensures the browser displays special characters and symbols properly.
+	• <meta name="viewport"...>: Makes the page scale properly on mobile devices.
+	• <title>: Sets the text shown in the browser tab and search engine results.
+• <body>: Holds all the visible content of the webpage, such as headings (<h1>), paragraphs (<p>), images, and links.
+If you're building a specific page, let me know:
+• What type of page you're creating (portfolio, blog, form, etc.)
+• Any specific elements you want to add (navigation bars, images, CSS links)
+I can generate a tailored starter template for you.
